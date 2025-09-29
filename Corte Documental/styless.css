@@ -1,0 +1,187 @@
+body {
+    margin: 0;
+    min-height: 100vh;           /* garante que ocupe pelo menos a tela inteira */
+    display: flex;
+    flex-direction: column;
+    align-items: center;         /* centraliza horizontalmente */
+    justify-content: flex-start; /* começa do topo, mas pode ajustar */
+    background-color: white;
+    font-family: "Segoe UI", sans-serif;
+    padding: 20px;               /* espaço ao redor do conteúdo */
+}
+
+/* Para limitar a largura e centralizar o conteúdo em "uma página" */
+body > * {
+        /* largura máxima do conteúdo */
+    width: 100%;                 /* ocupa 100% até o limite máximo */
+    margin: 0 auto;              /* centraliza horizontalmente */
+}
+/* Estilo do título principal */
+h1 {
+    text-align: center;      /* centraliza horizontalmente */
+    font-size: 32px;         /* tamanho grande para destaque */
+    font-weight: bold; 
+	background-color: #021f59;	/* negrito */
+    color: white;          /* azul combinando com botões */
+    margin: 2px 2px;          /* espaçamento acima e abaixo */
+    font-family: "Segoe UI", sans-serif;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.2); /* sombra suave */
+}
+/* A tabela ocupa a tela inteira */
+table.layout {
+    width: 100%;       /* largura total */
+    height: 100%;     /* altura fixa menor */
+    border-collapse: collapse;
+    margin: 0 auto;    /* centraliza horizontalmente se necessário */
+}
+
+/* Coluna dos botões */
+.col-botoes {
+    width: 220px;      /* largura fixa */
+    background-color: #021f59;
+    text-align: center;
+    vertical-align: top;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* Estilo dos botões */
+.col-botoes button {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    background-color: #00bf44;
+    color: white;
+    border: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.col-botoes button:hover {
+    background-color: #009e46;
+    transform: scale(1.05);
+}
+
+.col-botoes button:active {
+    background-color: #004578;
+    transform: scale(0.95);
+}
+
+/* Coluna da imagem */
+/* Coluna da imagem */
+.col-imagem {
+    padding: 10 px;
+    text-align: center;
+}
+
+/* Ajuste da imagem */
+.col-imagem img {
+    max-width: 100%;
+    max-height: 100%;   /* ocupa a altura disponível da coluna */
+    object-fit: contain;
+    border-radius: 10 px;
+}
+
+
+    /* Centralizar todas as tabelas na página */
+    table {
+        margin: 20px auto; /* centraliza horizontalmente */
+        border-collapse: collapse;
+        width: 90%; /* ocupa boa parte da tela, mas não 100% */
+        font-family: Segoe UI, Arial, sans-serif;
+        font-size: 14px;
+        text-align: center;
+    }
+
+    /* Bordas e espaçamento */
+    table, th, td {
+        border: 1px solid #ccc;
+        padding: 8px 12px;
+    }
+
+    /* Cabeçalho */
+    th {
+        background-color: #f2f2f2;
+        font-weight: bold;
+        color: #333;
+    }
+
+    /* Linhas alternadas */
+    tr:nth-child(even) {
+        background-color: #fafafa;
+    }
+
+    /* Botões */
+    .btn-editar {
+        background-color: #0078D7;
+        color: white;
+        border: none;
+        padding: 6px 10px;
+        margin: 2px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-size: 13px;
+    }
+
+    .btn-editar:hover {
+        background-color: #005A9E;
+    }
+
+    /* Checkboxes alinhados */
+    input[type="checkbox"] {
+        transform: scale(1.2);
+        cursor: pointer;
+    }
+
+/* Tabela 4 - IniciarcorteCentro */
+#IniciarcorteCentro table {
+    font-size: 11px; /* fonte menor no conteúdo */
+}
+
+#IniciarcorteCentro td {
+    padding: 2px 4px; /* menos espaço interno */
+}
+
+/* Botões da tabela 4 */
+#IniciarcorteCentro .btn-editar {
+    font-size: 10px;
+    padding: 2px 4px; /* botão compacto */
+    margin: 0.5px;    /* quase sem margem */
+}
+
+/* Tabela 2 - CarregarEstoqueDepositos */
+#CarregarEstoqueDepositos table {
+    font-size: 12px; /* reduz a fonte geral da tabela */
+}
+
+#CarregarEstoqueDepositos td {
+    padding: 4px 6px; /* ajusta para acompanhar a redução */
+}
+
+/* ===== BOTÕES PRINCIPAIS (fora das tabelas) ===== */
+#Tbtn1IniciarcorteDeposito button,
+#Tbtn2IniciarcorteDeposito button{
+    background-color: #0078D7;   /* Azul padrão Microsoft */
+    color: #fff;
+    border: none;
+    padding: 8px 14px;
+    margin: 6px 0;
+    border-radius: 5px;
+    font-family: Segoe UI, Arial, sans-serif;
+    font-size: 14px;
+    cursor: pointer;
+    width: 200px;        /* largura fixa para padronizar */
+    text-align: center;
+    transition: background-color 0.2s ease;
+}
+
+/* Hover */
+#Tbtn1IniciarcorteDeposito button:hover,
+#Tbtn2IniciarcorteDeposito button:hover {
+    background-color: #005A9E;
+}
+
